@@ -28,7 +28,7 @@
 
   /*grid -------------------------------------------------------*/
   .grid {
-    --grid-gap: 1rem;
+    --grid-gap: 0.5rem;
     display: flex;
     flex-wrap: wrap;
     gap: var(--grid-gap);

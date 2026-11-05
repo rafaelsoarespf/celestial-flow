@@ -66,13 +66,6 @@
   .p-md{padding:1.5rem;}
   .p-lg{padding:3rem;}
 
-  /*gap ----------------------------------------------------------*/
-  .gap-none{gap:0;}
-  .gap-sm{gap:.5rem;}
-  .gap{gap:1rem;}
-  .gap-md{gap:1.5rem;}
-  .gap-lg{gap:3rem;}
-
   /*width -------------------------------------------------------*/
   .width-50 {
     width: 100%;
@@ -258,4 +251,13 @@
   .height-min-100dvh {
     min-height: 100dvh;
   }
+}
+
+@layer layer5{
+  /*gap ----------------------------------------------------------*/
+  .gap-none{gap:0;}
+  .gap-sm{gap:.5rem;}
+  .gap{gap:1rem;}
+  .gap-md{gap:1.5rem;}
+  .gap-lg{gap:3rem;}
 }
