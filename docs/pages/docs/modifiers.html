@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!--About Project-->
+  <title>Celestial Flow</title>
+  <meta name="description" content="Modern CSS framework focused on elegance, responsiveness and clean design" />
+  <meta name="author" content="Rafael" />
+  <meta name="keywords" content="css, framework, responsive, modern ui, frontend, celestial-flow" />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:title" content="Celestial Flow" />
+  <meta property="og:description" content="Modern CSS framework focused on elegance and responsive design." />
+  <meta property="og:type" content="website" />
+
+  <!--Theme-->
+  <meta name="theme-color" content="#121212" />
+
+  <!--Content Security Policy (CSP)-->
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self';script-src 'self';style-src 'self' 'unsafe-inline';img-src 'self' data: blob:;font-src 'self' data:;connect-src 'self' https: ws: wss:;object-src 'none';base-uri 'self';form-action 'self';frame-ancestors 'none';upgrade-insecure-requests;" />
+  <!--Referrer Policy-->
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <!-- Permissions Policy-->
+  <meta http-equiv="Permissions-Policy"
+    content="camera=(),microphone=(),geolocation=(),payment=(),usb=(),accelerometer=(),gyroscope=(),magnetometer=()" />
+  <!-- HSTS (somente se usar HTTPS, configurar no servidor) -->
+  <!-- <meta http-equiv="Strict-Transport-Security" content="max-age=31536000; includeSubDomains"> -->
+  <!--Favicon-->
+  <link rel="icon" type="image/x-icon" href="./assets/icons/favicon.ico" />
+  <!--Celestial Flow-->
+  <link rel="stylesheet" href="../../../celestial-flow/css/fonts.css">
+  <link rel="stylesheet" href="../../../celestial-flow/css/reset.css">
+  <link rel="stylesheet" href="../../../celestial-flow/css/themes.css">
+  <link rel="stylesheet" href="../../../celestial-flow/css/globals.css">
+  <link rel="stylesheet" href="../../../celestial-flow/css/layout.css">
+  <link rel="stylesheet" href="../../../celestial-flow/css/spacing.css">
+  <link rel="stylesheet" href="../../../celestial-flow/css/typography.css">
+  <link rel="stylesheet" href="../../../celestial-flow/css/components.css">
+  <link rel="stylesheet" href="../../../celestial-flow/css/forms.css">
+  <link rel="stylesheet" href="../../../celestial-flow/css/overlays.css">
+  <link rel="stylesheet" href="../../../celestial-flow/css/structure.css">
+  <link rel="stylesheet" href="../../../celestial-flow/css/decorative.css">
+  <link rel="stylesheet" href="../../../celestial-flow/css/appearance.css">
+  <link rel="stylesheet" href="../../../celestial-flow/css/animations.css">
+  <!--Celestial Flow JS-->
+  <script src="../../../celestial-flow/js/celestial-flow.js" defer></script>
+  <!--CSS-->
+  <link rel="stylesheet" href="../../../docs/styles/index.css" />
+  <!--Scripts-->
+  <script type="module" src="../../dist/main.js"></script>
+</head>
+
+<body>
+  <div class="scroll-progress"></div>
+  <div class="sidebar-layout">
+    <aside class="sidebar doc-sidebar"></aside>
+
+    <main class="content">
+      <button class="sidebar__toggle" type="button" aria-label="Toggle sidebar">☰</button>
+
+      <!--hero ---------------------------------------------------------->
+      <section class="section-sm fx-glow center container">
+        <span class="text-overline">Documentation</span>
+        <h1 class="text-size-4xl text-spacing-sm mt-sm mb">Modifiers</h1>
+        <p class="width-600 center-self">One class changes background, border, and text color at once.</p>
+      </section>
+
+      <!--modifiers---------------------------------------------------->
+      <section class="section-sm">
+        <div class="container">
+          <span class="text-overline" id="modifiers">Modifiers</span>
+          <h2 class="text-spacing-sm mt-sm mb">Modifiers</h2>
+          <p class="mb-lg">Classes that override background, border, and text color at once — combine one
+            with almost any component (<code>.btn</code>, <code>.card</code>, <code>.badge</code>...)
+            to change its finish, instead of needing a dedicated variant class for every combination.</p>
+
+          <div class="grid mb-lg">
+            <!--surface-->
+            <div class="col-6 card surface">
+              <h4 class="mb-sm"><code>.surface</code></h4>
+              <p class="text-sm">Default layer — solid theme background, blurred.</p>
+              <pre class="card-code"><code>&lt;div class="card surface"&gt;...&lt;/div&gt;</code></pre>
+            </div>
+            <!--surface-2-->
+            <div class="col-6 card surface-2">
+              <h4 class="mb-sm"><code>.surface-2</code></h4>
+              <p class="text-sm">Nested layer, sits visually on top of <code>.surface</code>.</p>
+              <pre class="card-code"><code>&lt;div class="card surface-2"&gt;...&lt;/div&gt;</code></pre>
+            </div>
+            <!--ghost-->
+            <div class="col-6 card ghost">
+              <h4 class="mb-sm"><code>.ghost</code></h4>
+              <p class="text-sm">Outline only — no background, no blur.</p>
+              <pre class="card-code"><code>&lt;div class="card ghost"&gt;...&lt;/div&gt;</code></pre>
+            </div>
+            <!--phantom-->
+            <div class="col-6 card phantom">
+              <h4 class="mb-sm"><code>.phantom</code></h4>
+              <p class="text-sm">Blur only — no background tint, for glass over busy content.</p>
+              <pre class="card-code"><code>&lt;div class="card phantom"&gt;...&lt;/div&gt;</code></pre>
+            </div>
+            <!--soft-->
+            <div class="col-6 card soft">
+              <h4 class="mb-sm"><code>.soft</code></h4>
+              <p class="text-sm">Accent-tinted background, accent-colored text.</p>
+              <pre class="card-code"><code>&lt;div class="card soft"&gt;...&lt;/div&gt;</code></pre>
+            </div>
+            <!--accent-->
+            <div class="col-6 card accent">
+              <h4 class="mb-sm"><code>.accent</code></h4>
+              <p class="text-sm">Solid accent block, text automatically flips to on-accent.</p>
+              <pre class="card-code"><code>&lt;div class="card accent"&gt;...&lt;/div&gt;</code></pre>
+            </div>
+            <!--outline-->
+            <div class="col-6 card outline">
+              <h4 class="mb-sm"><code>.outline</code></h4>
+              <p class="text-sm">Transparent background with an accent border and text.</p>
+              <pre class="card-code"><code>&lt;div class="card outline"&gt;...&lt;/div&gt;</code></pre>
+            </div>
+            <!--invert-->
+            <div class="col-6 card invert">
+              <h4 class="mb-sm"><code>.invert</code></h4>
+              <p class="text-sm">Flips the theme: title color as background, its opposite as text.</p>
+              <pre class="card-code"><code>&lt;div class="card invert"&gt;...&lt;/div&gt;</code></pre>
+            </div>
+            <!--glow-->
+            <div class="col-6 card glow">
+              <h4 class="mb-sm"><code>.glow</code></h4>
+              <p class="text-sm">Soft accent halo. Change its color with <code>--glow-color</code>.</p>
+              <pre
+                class="card-code"><code>&lt;div class="card glow" style="--glow-color: #ec4899"&gt;...&lt;/div&gt;</code></pre>
+            </div>
+            <!--liquid-glass-->
+            <div class="card liquid-glass">
+              <h4 class="mb-sm"><code>.liquid-glass</code></h4>
+              <p class="text-sm">Frosted glass with a bright edge — shines over colorful or busy backgrounds.</p>
+              <pre class="card-code"><code>&lt;div class="card liquid-glass"&gt;...&lt;/div&gt;</code></pre>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="divider-fade"></div>
+      <!--next steps---------------------------------------------------->
+      <section class="card accent center text-center p-lg container">
+        <span class="text-overline">Next</span>
+        <h2 class="text-spacing-sm width-600 mt-sm mb">Start structuring your page</h2>
+        <p class="width-500 mb-lg">Containers, sections, grid, and alignment utilities to lay out any page.</p>
+        <a class="btn-outline" href="./layout.html">Layout →</a>
+      </section>
+    </main>
+  </div>
+</body>
+
+</html>
