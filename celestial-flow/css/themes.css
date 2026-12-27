@@ -1,14 +1,16 @@
 @layer layer0 {
 
 /*============================================================*/
-/* Light ======================================================*/
+/*Default ====================================================*/
+
+/* Light -----------------------------------------------------*/
 [data-theme="light"] {
   --color-background: linear-gradient(135deg, #f5f5f5, #ebebeb);
   --color-surface-1: #fafafa;
   --color-surface-2: #ffffff;
 
   --color-border: #dedede;
-  --color-accent: #507ddd;
+  --color-accent: #185ff7;
   --color-on-accent: #ffffff;
 
   --color-title: #171717;
@@ -48,15 +50,14 @@
   --blur: blur(10px);
 }
 
-/*============================================================*/
-/* Dark =======================================================*/
+/* Dark ------------------------------------------------------*/
 [data-theme="dark"] {
   --color-background: linear-gradient(135deg, #191919, #101010);
   --color-surface-1: #222222;
   --color-surface-2: #2b2b2b;
 
   --color-border: #3d3d3d;
-  --color-accent: #507ddd;
+  --color-accent: #185ff7;
   --color-on-accent: #ffffff;
 
   --color-title: #f4f4f4;
