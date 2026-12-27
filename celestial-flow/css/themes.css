@@ -97,20 +97,23 @@
   --blur: blur(10px);
 }
 
-/*============================================================*/
-/* Light Teal =================================================*/
-[data-theme="light-teal"] {
-  --color-background: linear-gradient(135deg, #EEF3F2, #DCE5E3);
-  --color-surface-1: #F7FAF9;
-  --color-surface-2: #E7EEEC;
 
-  --color-border: #BFDAD6;
+/*============================================================*/
+/*Colors =====================================================*/
+
+/* Light Teal ------------------------------------------------*/
+[data-theme="light-teal"] {
+  --color-background: linear-gradient(135deg, #EAF3F1, #D8E8E4);
+  --color-surface-1: #F4F9F7;
+  --color-surface-2: #E3EEEB;
+  --color-border: #C3D9D4;
+
   --color-accent: #1E7F7A;
-  --color-on-accent: #fff;
+  --color-on-accent: #FFFFFF;
 
   --color-title: #1B2426;
-  --color-subtitle: #3F4B4D;
-  --color-heading: #4F5B5D;
+  --color-subtitle: #354345;
+  --color-heading: #4A595A;
   --color-text: #5E6A6C;
 
   --letter-spacing-title-hero: -0.02em;
@@ -130,14 +133,14 @@
   --font-text: 400 1rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
   --font-text-sm: 400 0.875rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
 
-  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05);
-  --shadow-md: 0 4px 10px rgba(0, 0, 0, 0.08);
-  --shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.12);
+  --shadow-sm: 0 2px 4px rgba(20, 55, 52, 0.06);
+  --shadow-md: 0 4px 10px rgba(20, 55, 52, 0.09);
+  --shadow-lg: 0 10px 30px rgba(20, 55, 52, 0.13);
 
-  --shadow-inset-sm: inset 0 1px 2px rgba(0, 0, 0, 0.06);
-  --shadow-inset-md: inset 0 2px 5px rgba(0, 0, 0, 0.09);
-  --shadow-inset-lg: inset 0 3px 10px rgba(0, 0, 0, 0.13);
-  
+  --shadow-inset-sm: inset 0 1px 2px rgba(20, 55, 52, 0.06);
+  --shadow-inset-md: inset 0 2px 5px rgba(20, 55, 52, 0.09);
+  --shadow-inset-lg: inset 0 3px 10px rgba(20, 55, 52, 0.13);
+
   --radius-sm: 8px;
   --radius-md: 12px;
   --radius-lg: 20px;
@@ -145,21 +148,20 @@
   --blur: blur(10px);
 }
 
-/*============================================================*/
-/* Dark Teal ===================================================*/
+/* Dark Teal -------------------------------------------------*/
 [data-theme="dark-teal"] {
-  --color-background: linear-gradient(135deg, #0E1114, #171C20);
-  --color-surface-1: #171C20;
-  --color-surface-2: #22282D;
+  --color-background: linear-gradient(135deg, #121719, #1A2022);
+  --color-surface-1: #1B2224;
+  --color-surface-2: #252D2F;
+  --color-border: #3A4849;
 
-  --color-border: #2A3D3B;
-  --color-accent: #35A69C;
-  --color-on-accent: #fff;
+  --color-accent: #1E7F7A;
+  --color-on-accent: #FFFFFF;
 
-  --color-title: #F4F6F5;
-  --color-subtitle: #C8D0CE;
-  --color-heading: #B0BAB8;
-  --color-text: #A3ADAB;
+  --color-title: #F2F6F4;
+  --color-subtitle: #D0DAD6;
+  --color-heading: #B4C1BC;
+  --color-text: #9EADA7;
 
   --letter-spacing-title-hero: -0.02em;
   --letter-spacing-title: -0.01em;
@@ -178,20 +180,21 @@
   --font-text: 400 1rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
   --font-text-sm: 400 0.875rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
 
-  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.18);
-  --shadow-md: 0 4px 10px rgba(0, 0, 0, 0.28);
-  --shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.38);
+  --shadow-sm: inset 0 1px 0 rgba(255, 255, 255, 0.025), 0 2px 4px rgba(0, 0, 0, 0.22);
+  --shadow-md: inset 0 1px 0 rgba(255, 255, 255, 0.035), 0 4px 10px rgba(0, 0, 0, 0.30);
+  --shadow-lg: inset 0 1px 0 rgba(255, 255, 255, 0.045), 0 10px 30px rgba(0, 0, 0, 0.38);
 
-  --shadow-inset-sm: inset 0 1px 2px rgba(0, 0, 0, 0.06);
-  --shadow-inset-md: inset 0 2px 5px rgba(0, 0, 0, 0.09);
-  --shadow-inset-lg: inset 0 3px 10px rgba(0, 0, 0, 0.13);
-  
+  --shadow-inset-sm: inset 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-inset-md: inset 0 2px 5px rgba(0, 0, 0, 0.32);
+  --shadow-inset-lg: inset 0 3px 10px rgba(0, 0, 0, 0.40);
+
   --radius-sm: 8px;
   --radius-md: 12px;
   --radius-lg: 20px;
 
-  --blur: blur(14px);
+  --blur: blur(10px);
 }
+
 
 /*============================================================*/
 /* Nebula Light ================================================*/
