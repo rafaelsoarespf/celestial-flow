@@ -3,18 +3,18 @@
 /*============================================================*/
 /* Light ======================================================*/
 [data-theme="light"] {
-  --color-background: linear-gradient(135deg, #f6f7f9, #eceef1);
-  --color-surface-1: rgba(255, 255, 255, 0.8);
+  --color-background: linear-gradient(135deg, #f5f5f5, #ebebeb);
+  --color-surface-1: #fafafa;
   --color-surface-2: #ffffff;
 
-  --color-border: #dde1e6;
-  --color-accent: #4640de;
-  --color-on-accent: #fff;
+  --color-border: #dedede;
+  --color-accent: #507ddd;
+  --color-on-accent: #ffffff;
 
-  --color-title: #0f1115;
-  --color-subtitle: #262a31;
-  --color-heading: #3a3f47;
-  --color-text: #565c66;
+  --color-title: #171717;
+  --color-subtitle: #303030;
+  --color-heading: #494949;
+  --color-text: #666666;
 
   --letter-spacing-title-hero: -0.02em;
   --letter-spacing-title: -0.01em;
@@ -51,18 +51,18 @@
 /*============================================================*/
 /* Dark =======================================================*/
 [data-theme="dark"] {
-  --color-background: linear-gradient(135deg, #16181c, #0b0c0f);
-  --color-surface-1: rgba(255, 255, 255, 0.04);
-  --color-surface-2: #1c1f24;
+  --color-background: linear-gradient(135deg, #191919, #101010);
+  --color-surface-1: #222222;
+  --color-surface-2: #2b2b2b;
 
-  --color-border: #2a2e35;
-  --color-accent: #6d67ff;
+  --color-border: #3d3d3d;
+  --color-accent: #507ddd;
   --color-on-accent: #ffffff;
 
-  --color-title: #f5f6f8;
-  --color-subtitle: #d7d9dd;
-  --color-heading: #b8bcc4;
-  --color-text: #9a9fa8;
+  --color-title: #f4f4f4;
+  --color-subtitle: #dddddd;
+  --color-heading: #bdbdbd;
+  --color-text: #a0a0a0;
 
   --letter-spacing-title-hero: -0.02em;
   --letter-spacing-title: -0.01em;
@@ -81,13 +81,13 @@
   --font-text: 400 1rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
   --font-text-sm: 400 0.875rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
 
-  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.25);
-  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.35);
-  --shadow-lg: 0 12px 34px rgba(0, 0, 0, 0.45);
+  --shadow-sm: inset 0 1px 0 rgba(255, 255, 255, 0.04), 0 2px 4px rgba(0, 0, 0, 0.3);
+  --shadow-md: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 4px 10px rgba(0, 0, 0, 0.4);
+  --shadow-lg: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 10px 30px rgba(0, 0, 0, 0.5);
 
-  --shadow-inset-sm: inset 0 1px 2px rgba(0, 0, 0, 0.06);
-  --shadow-inset-md: inset 0 2px 5px rgba(0, 0, 0, 0.09);
-  --shadow-inset-lg: inset 0 3px 10px rgba(0, 0, 0, 0.13);
+  --shadow-inset-sm: inset 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-inset-md: inset 0 2px 5px rgba(0, 0, 0, 0.4);
+  --shadow-inset-lg: inset 0 3px 10px rgba(0, 0, 0, 0.5);
 
   --radius-sm: 8px;
   --radius-md: 12px;
