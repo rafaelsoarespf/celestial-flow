@@ -197,13 +197,14 @@
 
 
 /*============================================================*/
-/* Nebula Light ================================================*/
+/* Nebula Light ==============================================*/
 [data-theme="nebula-light"] {
-  --color-background: linear-gradient(135deg, #EAF2FF, #DCE7F7);
-  --color-surface-1: rgba(255, 255, 255, 0.55);
-  --color-surface-2: rgba(255, 255, 255, 0.75);
+  --color-background: linear-gradient(135deg, #E6EEFF, #D7E3F8);
 
-  --color-border: rgba(120, 140, 180, 0.18);
+  --color-surface-1: rgba(239, 244, 255, 0.82);
+  --color-surface-2: rgba(248, 250, 255, 0.90);
+
+  --color-border: rgba(105, 130, 185, 0.22);
   --color-accent: #6B87F0;
   --color-on-accent: #FFFFFF;
 
@@ -236,7 +237,7 @@
   --shadow-inset-sm: inset 0 1px 2px rgba(0, 0, 0, 0.06);
   --shadow-inset-md: inset 0 2px 5px rgba(0, 0, 0, 0.09);
   --shadow-inset-lg: inset 0 3px 10px rgba(0, 0, 0, 0.13);
-  
+
   --radius-sm: 8px;
   --radius-md: 12px;
   --radius-lg: 20px;
@@ -245,13 +246,14 @@
 }
 
 /*============================================================*/
-/* Nebula Dark =================================================*/
+/* Nebula Dark ===============================================*/
 [data-theme="nebula-dark"] {
-  --color-background: linear-gradient(135deg, #03030A, #090B16);
-  --color-surface-1: rgba(255, 255, 255, 0.04);
-  --color-surface-2: rgba(255, 255, 255, 0.07);
+  --color-background: linear-gradient(135deg, #050817, #0B1020);
 
-  --color-border: rgba(124, 156, 255, 0.15);
+  --color-surface-1: rgba(13, 20, 39, 0.82);
+  --color-surface-2: rgba(20, 29, 53, 0.90);
+
+  --color-border: rgba(135, 160, 255, 0.18);
   --color-accent: #8FA9FF;
   --color-on-accent: #0B0D16;
 
@@ -284,7 +286,7 @@
   --shadow-inset-sm: inset 0 1px 2px rgba(0, 0, 0, 0.06);
   --shadow-inset-md: inset 0 2px 5px rgba(0, 0, 0, 0.09);
   --shadow-inset-lg: inset 0 3px 10px rgba(0, 0, 0, 0.13);
-  
+
   --radius-sm: 8px;
   --radius-md: 12px;
   --radius-lg: 20px;
