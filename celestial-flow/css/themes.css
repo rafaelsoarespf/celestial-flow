@@ -197,7 +197,9 @@
 
 
 /*============================================================*/
-/* Nebula Light ==============================================*/
+/*============================================================*/
+
+/* Nebula Light ----------------------------------------------*/
 [data-theme="nebula-light"] {
   --color-background: linear-gradient(135deg, #E6EEFF, #D7E3F8);
 
@@ -246,7 +248,7 @@
 }
 
 /*============================================================*/
-/* Nebula Dark ===============================================*/
+/* Nebula Dark -----------------------------------------------*/
 [data-theme="nebula-dark"] {
   --color-background: linear-gradient(135deg, #050817, #0B1020);
 
@@ -295,20 +297,21 @@
 }
 
 /*============================================================*/
-/* Coffee =======================================================*/
+/* Coffee ====================================================*/
 [data-theme="coffee"] {
-  --color-background: linear-gradient(135deg, #C9A876, #8B6F47);
-  --color-surface-1: rgba(255, 248, 240, 0.30);
-  --color-surface-2: rgba(255, 248, 240, 0.45);
+  --color-background: linear-gradient(135deg, #634531 0%, #5E432F 55%, #59402E 100%);
 
-  --color-border: rgba(70, 45, 25, 0.2);
-  --color-accent: #6F4423;
-  --color-on-accent: #FFF6EA;
+  --color-surface-1: rgba(113, 82, 60, 0.92);
+  --color-surface-2: rgba(126, 92, 66, 0.94);
+  --color-border: rgba(226, 201, 171, 0.20);
 
-  --color-title: #2B1B10;
-  --color-subtitle: #4A3423;
-  --color-heading: #5C4531;
-  --color-text: #6B5240;
+  --color-accent: #B8895A;
+  --color-on-accent: #2B1D13;
+
+  --color-title: #F4E9D9;
+  --color-subtitle: #E2D1BC;
+  --color-heading: #EADAC6;
+  --color-text: #D8C6AF;
 
   --letter-spacing-title-hero: -0.01em;
   --letter-spacing-title: 0;
@@ -327,22 +330,20 @@
   --font-text: 400 1rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
   --font-text-sm: 400 0.875rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
 
-  --shadow-sm: 0 2px 4px rgba(47, 36, 30, 0.06);
-  --shadow-md: 0 4px 10px rgba(47, 36, 30, 0.10);
-  --shadow-lg: 0 10px 30px rgba(47, 36, 30, 0.16);
+  --shadow-sm: 0 2px 4px rgba(35, 22, 14, 0.12);
+  --shadow-md: 0 4px 10px rgba(35, 22, 14, 0.17);
+  --shadow-lg: 0 10px 30px rgba(35, 22, 14, 0.23);
 
-  --shadow-inset-sm: inset 0 1px 2px rgba(0, 0, 0, 0.06);
-  --shadow-inset-md: inset 0 2px 5px rgba(0, 0, 0, 0.09);
-  --shadow-inset-lg: inset 0 3px 10px rgba(0, 0, 0, 0.13);
-  
+  --shadow-inset-sm: inset 0 1px 2px rgba(245, 225, 199, 0.04);
+  --shadow-inset-md: inset 0 2px 5px rgba(245, 225, 199, 0.05);
+  --shadow-inset-lg: inset 0 3px 10px rgba(245, 225, 199, 0.07);
+
   --radius-sm: 8px;
   --radius-md: 12px;
   --radius-lg: 20px;
 
   --blur: blur(12px);
 }
-
-
 
 /*============================================================*/
 /* Paper ========================================================*/
