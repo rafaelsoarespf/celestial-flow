@@ -41,6 +41,9 @@ const CF_THEME_GROUPS = [
       ["light-red", "Light Red"],
       ["light-salmon", "Light Salmon"],
       ["light-orange", "Light Orange"],
+      ["light-amber", "Light Amber"],
+      ["light-yellow", "Light Yellow"],
+      ["light-lime", "Light Lime"],
     ],
   },
   {
@@ -68,7 +71,11 @@ const CF_THEME_GROUPS = [
 
       ["dark-red", "Dark Red"],
       ["dark-salmon", "Dark Salmon"],
-      ["dark-orange", "Dark Orange"],      
+      ["dark-orange", "Dark Orange"],
+      ["dark-amber", "Dark Amber"],
+      ["dark-yellow", "Dark Yellow"],
+      ["dark-lime", "Dark Lime"],
+      
     ],
   },
 ];
