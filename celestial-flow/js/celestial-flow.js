@@ -38,7 +38,9 @@ const CF_THEME_GROUPS = [
       ["ice-cream", "Ice Cream"],
       ["khaki", "Khaki"],
 
-
+      ["light-red", "Light Red"],
+      ["light-salmon", "Light Salmon"],
+      ["light-orange", "Light Orange"],
     ],
   },
   {
@@ -62,7 +64,11 @@ const CF_THEME_GROUPS = [
       ["hacker", "Hacker"],
       ["space", "Space"],
       ["destiny", "Destiny"],
-      
+
+
+      ["dark-red", "Dark Red"],
+      ["dark-salmon", "Dark Salmon"],
+      ["dark-orange", "Dark Orange"],      
     ],
   },
 ];
