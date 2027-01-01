@@ -31,6 +31,14 @@ const CF_THEME_GROUPS = [
       ["sakura", "Sakura"],
       ["coffee", "Coffee"],
       ["ink", "Ink"],
+      ["gold", "Gold"],
+      ["citrus", "Citrus"],
+      ["candy", "Candy"],
+      ["princess", "Princess"],
+      ["ice-cream", "Ice Cream"],
+      ["khaki", "Khaki"],
+
+
     ],
   },
   {
@@ -43,7 +51,18 @@ const CF_THEME_GROUPS = [
       ["blacksteel", "Blacksteel"],
       ["forest", "Forest"],
       ["nord", "Nord"],
-      ["gold", "Gold"],
+      
+      ["ember", "Ember"],
+      ["terminal", "Terminal"],
+      ["sunset", "Sunset"],
+      ["twilight", "Twilight"],
+      ["star", "Star"],
+      ["phantom", "Phantom"],
+      ["cyberpunk", "Cyberpunk"],
+      ["hacker", "Hacker"],
+      ["space", "Space"],
+      ["destiny", "Destiny"],
+      
     ],
   },
 ];
