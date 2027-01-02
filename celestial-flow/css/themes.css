@@ -609,7 +609,7 @@
   --radius-lg: 20px;
 
   --blur: blur(10px);
-}
+}z
 
 /* Light Lime ------------------------------------------------*/
 [data-theme="light-lime"] {
@@ -713,20 +713,24 @@
   --blur: blur(10px);
 }
 
-/* Light Teal ------------------------------------------------*/
-[data-theme="light-teal"] {
-  --color-background: linear-gradient(135deg, #EAF3F1, #D8E8E4);
-  --color-surface-1: #F4F9F7;
-  --color-surface-2: #E3EEEB;
-  --color-border: #C3D9D4;
+/* Light Green -----------------------------------------------*/
+[data-theme="light-green"] {
+  --color-background:
+    radial-gradient(ellipse 45% 55% at 100% 0%, rgba(22, 163, 74, 0.34), transparent 100%) fixed,
+    radial-gradient(ellipse 40% 50% at 0% 45%, rgba(74, 222, 128, 0.30), transparent 100%) fixed,
+    radial-gradient(ellipse 65% 45% at 60% 112%, rgba(15, 128, 61, 0.28), transparent 100%) fixed,
+    #F7FDF8;
+  --color-surface-1: #FFFFFF;
+  --color-surface-2: #E9F9EE;
+  --color-border: #BCE8CB;
 
-  --color-accent: #1E7F7A;
+  --color-accent: #16A34A;
   --color-on-accent: #FFFFFF;
 
-  --color-title: #1B2426;
-  --color-subtitle: #354345;
-  --color-heading: #4A595A;
-  --color-text: #5E6A6C;
+  --color-title: #06210F;
+  --color-subtitle: #0E3A1E;
+  --color-heading: #1E5232;
+  --color-text: #486C55;
 
   --letter-spacing-title-hero: -0.02em;
   --letter-spacing-title: -0.01em;
@@ -745,13 +749,13 @@
   --font-text: 400 1rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
   --font-text-sm: 400 0.875rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
 
-  --shadow-sm: 0 2px 4px rgba(20, 55, 52, 0.06);
-  --shadow-md: 0 4px 10px rgba(20, 55, 52, 0.09);
-  --shadow-lg: 0 10px 30px rgba(20, 55, 52, 0.13);
+  --shadow-sm: 0 2px 4px rgba(8, 80, 36, 0.06);
+  --shadow-md: 0 4px 10px rgba(8, 80, 36, 0.09);
+  --shadow-lg: 0 10px 30px rgba(8, 80, 36, 0.13);
 
-  --shadow-inset-sm: inset 0 1px 2px rgba(20, 55, 52, 0.06);
-  --shadow-inset-md: inset 0 2px 5px rgba(20, 55, 52, 0.09);
-  --shadow-inset-lg: inset 0 3px 10px rgba(20, 55, 52, 0.13);
+  --shadow-inset-sm: inset 0 1px 2px rgba(8, 80, 36, 0.06);
+  --shadow-inset-md: inset 0 2px 5px rgba(8, 80, 36, 0.09);
+  --shadow-inset-lg: inset 0 3px 10px rgba(8, 80, 36, 0.13);
 
   --radius-sm: 8px;
   --radius-md: 12px;
@@ -760,22 +764,24 @@
   --blur: blur(10px);
 }
 
+/* Dark Green ------------------------------------------------*/
+[data-theme="dark-green"] {
+  --color-background:
+    radial-gradient(ellipse 45% 55% at 100% 0%, rgba(22, 163, 74, 0.34), transparent 100%) fixed,
+    radial-gradient(ellipse 40% 50% at 0% 45%, rgba(74, 222, 128, 0.13), transparent 100%) fixed,
+    radial-gradient(ellipse 65% 45% at 60% 112%, rgba(15, 128, 61, 0.32), transparent 100%) fixed,
+    #070E09;
+  --color-surface-1: #0E1912;
+  --color-surface-2: #14241A;
+  --color-border: #1F4A2E;
 
-
-/* Dark Teal -------------------------------------------------*/
-[data-theme="dark-teal"] {
-  --color-background: linear-gradient(135deg, #121719, #1A2022);
-  --color-surface-1: #1B2224;
-  --color-surface-2: #252D2F;
-  --color-border: #3A4849;
-
-  --color-accent: #1E7F7A;
+  --color-accent: #16A34A;
   --color-on-accent: #FFFFFF;
 
-  --color-title: #F2F6F4;
-  --color-subtitle: #D0DAD6;
-  --color-heading: #B4C1BC;
-  --color-text: #9EADA7;
+  --color-title: #FFFFFF;
+  --color-subtitle: #DCEFE2;
+  --color-heading: #B6D6C1;
+  --color-text: #8FB09B;
 
   --letter-spacing-title-hero: -0.02em;
   --letter-spacing-title: -0.01em;
@@ -809,6 +815,719 @@
   --blur: blur(10px);
 }
 
+/* Light Mint ------------------------------------------------*/
+[data-theme="light-mint"] {
+  --color-background:
+    radial-gradient(ellipse 45% 55% at 100% 0%, rgba(46, 214, 163, 0.44), transparent 100%) fixed,
+    radial-gradient(ellipse 40% 50% at 0% 45%, rgba(110, 231, 240, 0.36), transparent 100%) fixed,
+    radial-gradient(ellipse 65% 45% at 60% 112%, rgba(20, 184, 140, 0.32), transparent 100%) fixed,
+    #F5FFFB;
+  --color-surface-1: #FFFFFF;
+  --color-surface-2: #E4FBF2;
+  --color-border: #AFEFD8;
+
+  --color-accent: #22CB96;
+  --color-on-accent: #002419;
+
+  --color-title: #04271C;
+  --color-subtitle: #0A3D2D;
+  --color-heading: #1B5441;
+  --color-text: #456D60;
+
+  --letter-spacing-title-hero: -0.02em;
+  --letter-spacing-title: -0.01em;
+  --letter-spacing-subtitle: 0;
+  --letter-spacing-heading: 0;
+  --letter-spacing-text: 0;
+
+  --font-title-hero: 700 clamp(2.5rem, 1.25rem + 5vw, 5.5rem) "Sora", -apple-system, "Segoe UI", sans-serif;
+  --font-title: 700 clamp(1.75rem, 1.4rem + 1.5vw, 2.25rem) "Sora", -apple-system, "Segoe UI", sans-serif;
+  --font-subtitle: 600 clamp(1.375rem, 1.2rem + 0.7vw, 1.75rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-3: 600 clamp(1.25rem, 1.15rem + 0.4vw, 1.5rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-4: 600 clamp(1.125rem, 1.05rem + 0.3vw, 1.25rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-5: 600 clamp(1.0625rem, 1rem + 0.25vw, 1.125rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-6: 600 1rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text-lg: 400 1.25rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text: 400 1rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text-sm: 400 0.875rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+
+  --shadow-sm: 0 2px 4px rgba(8, 90, 66, 0.06);
+  --shadow-md: 0 4px 10px rgba(8, 90, 66, 0.09);
+  --shadow-lg: 0 10px 30px rgba(8, 90, 66, 0.13);
+
+  --shadow-inset-sm: inset 0 1px 2px rgba(8, 90, 66, 0.06);
+  --shadow-inset-md: inset 0 2px 5px rgba(8, 90, 66, 0.09);
+  --shadow-inset-lg: inset 0 3px 10px rgba(8, 90, 66, 0.13);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  --blur: blur(10px);
+}
+
+/* Dark Mint -------------------------------------------------*/
+[data-theme="dark-mint"] {
+  --color-background:
+    radial-gradient(ellipse 45% 55% at 100% 0%, rgba(46, 214, 163, 0.28), transparent 100%) fixed,
+    radial-gradient(ellipse 40% 50% at 0% 45%, rgba(110, 231, 240, 0.12), transparent 100%) fixed,
+    radial-gradient(ellipse 65% 45% at 60% 112%, rgba(20, 184, 140, 0.26), transparent 100%) fixed,
+    #060E0C;
+  --color-surface-1: #0D1916;
+  --color-surface-2: #12241F;
+  --color-border: #1D4A3D;
+
+  --color-accent: #22CB96;
+  --color-on-accent: #002419;
+
+  --color-title: #FFFFFF;
+  --color-subtitle: #DAF1E9;
+  --color-heading: #B2D8CB;
+  --color-text: #8BB2A5;
+
+  --letter-spacing-title-hero: -0.02em;
+  --letter-spacing-title: -0.01em;
+  --letter-spacing-subtitle: 0;
+  --letter-spacing-heading: 0;
+  --letter-spacing-text: 0;
+
+  --font-title-hero: 700 clamp(2.5rem, 1.25rem + 5vw, 5.5rem) "Sora", -apple-system, "Segoe UI", sans-serif;
+  --font-title: 700 clamp(1.75rem, 1.4rem + 1.5vw, 2.25rem) "Sora", -apple-system, "Segoe UI", sans-serif;
+  --font-subtitle: 600 clamp(1.375rem, 1.2rem + 0.7vw, 1.75rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-3: 600 clamp(1.25rem, 1.15rem + 0.4vw, 1.5rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-4: 600 clamp(1.125rem, 1.05rem + 0.3vw, 1.25rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-5: 600 clamp(1.0625rem, 1rem + 0.25vw, 1.125rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-6: 600 1rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text-lg: 400 1.25rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text: 400 1rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text-sm: 400 0.875rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+
+  --shadow-sm: inset 0 1px 0 rgba(255, 255, 255, 0.025), 0 2px 4px rgba(0, 0, 0, 0.22);
+  --shadow-md: inset 0 1px 0 rgba(255, 255, 255, 0.035), 0 4px 10px rgba(0, 0, 0, 0.30);
+  --shadow-lg: inset 0 1px 0 rgba(255, 255, 255, 0.045), 0 10px 30px rgba(0, 0, 0, 0.38);
+
+  --shadow-inset-sm: inset 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-inset-md: inset 0 2px 5px rgba(0, 0, 0, 0.32);
+  --shadow-inset-lg: inset 0 3px 10px rgba(0, 0, 0, 0.40);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  --blur: blur(10px);
+}
+
+/* Light Teal ------------------------------------------------*/
+[data-theme="light-teal"] {
+  --color-background:
+    radial-gradient(ellipse 45% 55% at 100% 0%, rgba(13, 148, 136, 0.38), transparent 100%) fixed,
+    radial-gradient(ellipse 40% 50% at 0% 45%, rgba(45, 170, 200, 0.30), transparent 100%) fixed,
+    radial-gradient(ellipse 65% 45% at 60% 112%, rgba(15, 110, 110, 0.32), transparent 100%) fixed,
+    #F5FCFC;
+  --color-surface-1: #FFFFFF;
+  --color-surface-2: #E5F6F5;
+  --color-border: #B3E0DC;
+
+  --color-accent: #0D9488;
+  --color-on-accent: #FFFFFF;
+
+  --color-title: #042423;
+  --color-subtitle: #093938;
+  --color-heading: #184F4D;
+  --color-text: #43696A;
+
+  --letter-spacing-title-hero: -0.02em;
+  --letter-spacing-title: -0.01em;
+  --letter-spacing-subtitle: 0;
+  --letter-spacing-heading: 0;
+  --letter-spacing-text: 0;
+
+  --font-title-hero: 700 clamp(2.5rem, 1.25rem + 5vw, 5.5rem) "Sora", -apple-system, "Segoe UI", sans-serif;
+  --font-title: 700 clamp(1.75rem, 1.4rem + 1.5vw, 2.25rem) "Sora", -apple-system, "Segoe UI", sans-serif;
+  --font-subtitle: 600 clamp(1.375rem, 1.2rem + 0.7vw, 1.75rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-3: 600 clamp(1.25rem, 1.15rem + 0.4vw, 1.5rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-4: 600 clamp(1.125rem, 1.05rem + 0.3vw, 1.25rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-5: 600 clamp(1.0625rem, 1rem + 0.25vw, 1.125rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-6: 600 1rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text-lg: 400 1.25rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text: 400 1rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text-sm: 400 0.875rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+
+  --shadow-sm: 0 2px 4px rgba(6, 74, 72, 0.06);
+  --shadow-md: 0 4px 10px rgba(6, 74, 72, 0.09);
+  --shadow-lg: 0 10px 30px rgba(6, 74, 72, 0.13);
+
+  --shadow-inset-sm: inset 0 1px 2px rgba(6, 74, 72, 0.06);
+  --shadow-inset-md: inset 0 2px 5px rgba(6, 74, 72, 0.09);
+  --shadow-inset-lg: inset 0 3px 10px rgba(6, 74, 72, 0.13);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  --blur: blur(10px);
+}
+
+/* Dark Teal -------------------------------------------------*/
+[data-theme="dark-teal"] {
+  --color-background:
+    radial-gradient(ellipse 45% 55% at 100% 0%, rgba(13, 148, 136, 0.36), transparent 100%) fixed,
+    radial-gradient(ellipse 40% 50% at 0% 45%, rgba(45, 170, 200, 0.16), transparent 100%) fixed,
+    radial-gradient(ellipse 65% 45% at 60% 112%, rgba(15, 110, 110, 0.36), transparent 100%) fixed,
+    #051011;
+  --color-surface-1: #0B1B1C;
+  --color-surface-2: #102627;
+  --color-border: #1B4B4C;
+
+  --color-accent: #0D9488;
+  --color-on-accent: #FFFFFF;
+
+  --color-title: #FFFFFF;
+  --color-subtitle: #D8EEED;
+  --color-heading: #AFD3D2;
+  --color-text: #87AEAE;
+
+  --letter-spacing-title-hero: -0.02em;
+  --letter-spacing-title: -0.01em;
+  --letter-spacing-subtitle: 0;
+  --letter-spacing-heading: 0;
+  --letter-spacing-text: 0;
+
+  --font-title-hero: 700 clamp(2.5rem, 1.25rem + 5vw, 5.5rem) "Sora", -apple-system, "Segoe UI", sans-serif;
+  --font-title: 700 clamp(1.75rem, 1.4rem + 1.5vw, 2.25rem) "Sora", -apple-system, "Segoe UI", sans-serif;
+  --font-subtitle: 600 clamp(1.375rem, 1.2rem + 0.7vw, 1.75rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-3: 600 clamp(1.25rem, 1.15rem + 0.4vw, 1.5rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-4: 600 clamp(1.125rem, 1.05rem + 0.3vw, 1.25rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-5: 600 clamp(1.0625rem, 1rem + 0.25vw, 1.125rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-6: 600 1rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text-lg: 400 1.25rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text: 400 1rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text-sm: 400 0.875rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+
+  --shadow-sm: inset 0 1px 0 rgba(255, 255, 255, 0.025), 0 2px 4px rgba(0, 0, 0, 0.22);
+  --shadow-md: inset 0 1px 0 rgba(255, 255, 255, 0.035), 0 4px 10px rgba(0, 0, 0, 0.30);
+  --shadow-lg: inset 0 1px 0 rgba(255, 255, 255, 0.045), 0 10px 30px rgba(0, 0, 0, 0.38);
+
+  --shadow-inset-sm: inset 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-inset-md: inset 0 2px 5px rgba(0, 0, 0, 0.32);
+  --shadow-inset-lg: inset 0 3px 10px rgba(0, 0, 0, 0.40);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  --blur: blur(10px);
+}
+
+/* Light Turquoise -------------------------------------------*/
+[data-theme="light-turquoise"] {
+  --color-background:
+    radial-gradient(ellipse 45% 55% at 100% 0%, rgba(16, 196, 190, 0.44), transparent 100%) fixed,
+    radial-gradient(ellipse 40% 50% at 0% 45%, rgba(70, 190, 255, 0.32), transparent 100%) fixed,
+    radial-gradient(ellipse 65% 45% at 60% 112%, rgba(0, 160, 165, 0.30), transparent 100%) fixed,
+    #F4FEFE;
+  --color-surface-1: #FFFFFF;
+  --color-surface-2: #E2F9F9;
+  --color-border: #ABEBE9;
+
+  --color-accent: #10C4BE;
+  --color-on-accent: #002322;
+
+  --color-title: #032827;
+  --color-subtitle: #083E3D;
+  --color-heading: #185553;
+  --color-text: #426E6D;
+
+  --letter-spacing-title-hero: -0.02em;
+  --letter-spacing-title: -0.01em;
+  --letter-spacing-subtitle: 0;
+  --letter-spacing-heading: 0;
+  --letter-spacing-text: 0;
+
+  --font-title-hero: 700 clamp(2.5rem, 1.25rem + 5vw, 5.5rem) "Sora", -apple-system, "Segoe UI", sans-serif;
+  --font-title: 700 clamp(1.75rem, 1.4rem + 1.5vw, 2.25rem) "Sora", -apple-system, "Segoe UI", sans-serif;
+  --font-subtitle: 600 clamp(1.375rem, 1.2rem + 0.7vw, 1.75rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-3: 600 clamp(1.25rem, 1.15rem + 0.4vw, 1.5rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-4: 600 clamp(1.125rem, 1.05rem + 0.3vw, 1.25rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-5: 600 clamp(1.0625rem, 1rem + 0.25vw, 1.125rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-6: 600 1rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text-lg: 400 1.25rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text: 400 1rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text-sm: 400 0.875rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+
+  --shadow-sm: 0 2px 4px rgba(4, 88, 88, 0.06);
+  --shadow-md: 0 4px 10px rgba(4, 88, 88, 0.09);
+  --shadow-lg: 0 10px 30px rgba(4, 88, 88, 0.13);
+
+  --shadow-inset-sm: inset 0 1px 2px rgba(4, 88, 88, 0.06);
+  --shadow-inset-md: inset 0 2px 5px rgba(4, 88, 88, 0.09);
+  --shadow-inset-lg: inset 0 3px 10px rgba(4, 88, 88, 0.13);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  --blur: blur(10px);
+}
+
+/* Dark Turquoise --------------------------------------------*/
+[data-theme="dark-turquoise"] {
+  --color-background:
+    radial-gradient(ellipse 45% 55% at 100% 0%, rgba(16, 196, 190, 0.30), transparent 100%) fixed,
+    radial-gradient(ellipse 40% 50% at 0% 45%, rgba(70, 190, 255, 0.13), transparent 100%) fixed,
+    radial-gradient(ellipse 65% 45% at 60% 112%, rgba(0, 160, 165, 0.28), transparent 100%) fixed,
+    #050E10;
+  --color-surface-1: #0B1A1C;
+  --color-surface-2: #102527;
+  --color-border: #1A4B4D;
+
+  --color-accent: #10C4BE;
+  --color-on-accent: #002322;
+
+  --color-title: #FFFFFF;
+  --color-subtitle: #D9F0F0;
+  --color-heading: #B1D7D7;
+  --color-text: #89B1B2;
+
+  --letter-spacing-title-hero: -0.02em;
+  --letter-spacing-title: -0.01em;
+  --letter-spacing-subtitle: 0;
+  --letter-spacing-heading: 0;
+  --letter-spacing-text: 0;
+
+  --font-title-hero: 700 clamp(2.5rem, 1.25rem + 5vw, 5.5rem) "Sora", -apple-system, "Segoe UI", sans-serif;
+  --font-title: 700 clamp(1.75rem, 1.4rem + 1.5vw, 2.25rem) "Sora", -apple-system, "Segoe UI", sans-serif;
+  --font-subtitle: 600 clamp(1.375rem, 1.2rem + 0.7vw, 1.75rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-3: 600 clamp(1.25rem, 1.15rem + 0.4vw, 1.5rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-4: 600 clamp(1.125rem, 1.05rem + 0.3vw, 1.25rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-5: 600 clamp(1.0625rem, 1rem + 0.25vw, 1.125rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-6: 600 1rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text-lg: 400 1.25rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text: 400 1rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text-sm: 400 0.875rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+
+  --shadow-sm: inset 0 1px 0 rgba(255, 255, 255, 0.025), 0 2px 4px rgba(0, 0, 0, 0.22);
+  --shadow-md: inset 0 1px 0 rgba(255, 255, 255, 0.035), 0 4px 10px rgba(0, 0, 0, 0.30);
+  --shadow-lg: inset 0 1px 0 rgba(255, 255, 255, 0.045), 0 10px 30px rgba(0, 0, 0, 0.38);
+
+  --shadow-inset-sm: inset 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-inset-md: inset 0 2px 5px rgba(0, 0, 0, 0.32);
+  --shadow-inset-lg: inset 0 3px 10px rgba(0, 0, 0, 0.40);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  --blur: blur(10px);
+}
+
+/* Light Cyan ------------------------------------------------*/
+[data-theme="light-cyan"] {
+  --color-background:
+    radial-gradient(ellipse 45% 55% at 100% 0%, rgba(6, 182, 212, 0.44), transparent 100%) fixed,
+    radial-gradient(ellipse 40% 50% at 0% 45%, rgba(100, 150, 255, 0.28), transparent 100%) fixed,
+    radial-gradient(ellipse 65% 45% at 60% 112%, rgba(0, 140, 180, 0.30), transparent 100%) fixed,
+    #F4FDFF;
+  --color-surface-1: #FFFFFF;
+  --color-surface-2: #E2F7FC;
+  --color-border: #ACE6F2;
+
+  --color-accent: #06B6D4;
+  --color-on-accent: #001F26;
+
+  --color-title: #03242C;
+  --color-subtitle: #083945;
+  --color-heading: #174F5E;
+  --color-text: #416975;
+
+  --letter-spacing-title-hero: -0.02em;
+  --letter-spacing-title: -0.01em;
+  --letter-spacing-subtitle: 0;
+  --letter-spacing-heading: 0;
+  --letter-spacing-text: 0;
+
+  --font-title-hero: 700 clamp(2.5rem, 1.25rem + 5vw, 5.5rem) "Sora", -apple-system, "Segoe UI", sans-serif;
+  --font-title: 700 clamp(1.75rem, 1.4rem + 1.5vw, 2.25rem) "Sora", -apple-system, "Segoe UI", sans-serif;
+  --font-subtitle: 600 clamp(1.375rem, 1.2rem + 0.7vw, 1.75rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-3: 600 clamp(1.25rem, 1.15rem + 0.4vw, 1.5rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-4: 600 clamp(1.125rem, 1.05rem + 0.3vw, 1.25rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-5: 600 clamp(1.0625rem, 1rem + 0.25vw, 1.125rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-6: 600 1rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text-lg: 400 1.25rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text: 400 1rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text-sm: 400 0.875rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+
+  --shadow-sm: 0 2px 4px rgba(3, 82, 100, 0.06);
+  --shadow-md: 0 4px 10px rgba(3, 82, 100, 0.09);
+  --shadow-lg: 0 10px 30px rgba(3, 82, 100, 0.13);
+
+  --shadow-inset-sm: inset 0 1px 2px rgba(3, 82, 100, 0.06);
+  --shadow-inset-md: inset 0 2px 5px rgba(3, 82, 100, 0.09);
+  --shadow-inset-lg: inset 0 3px 10px rgba(3, 82, 100, 0.13);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  --blur: blur(10px);
+}
+
+/* Dark Cyan -------------------------------------------------*/
+[data-theme="dark-cyan"] {
+  --color-background:
+    radial-gradient(ellipse 45% 55% at 100% 0%, rgba(6, 182, 212, 0.32), transparent 100%) fixed,
+    radial-gradient(ellipse 40% 50% at 0% 45%, rgba(100, 150, 255, 0.15), transparent 100%) fixed,
+    radial-gradient(ellipse 65% 45% at 60% 112%, rgba(0, 140, 180, 0.28), transparent 100%) fixed,
+    #050D12;
+  --color-surface-1: #0B181E;
+  --color-surface-2: #10222B;
+  --color-border: #1A4553;
+
+  --color-accent: #06B6D4;
+  --color-on-accent: #001F26;
+
+  --color-title: #FFFFFF;
+  --color-subtitle: #D9EEF3;
+  --color-heading: #B0D4DE;
+  --color-text: #88AEBA;
+
+  --letter-spacing-title-hero: -0.02em;
+  --letter-spacing-title: -0.01em;
+  --letter-spacing-subtitle: 0;
+  --letter-spacing-heading: 0;
+  --letter-spacing-text: 0;
+
+  --font-title-hero: 700 clamp(2.5rem, 1.25rem + 5vw, 5.5rem) "Sora", -apple-system, "Segoe UI", sans-serif;
+  --font-title: 700 clamp(1.75rem, 1.4rem + 1.5vw, 2.25rem) "Sora", -apple-system, "Segoe UI", sans-serif;
+  --font-subtitle: 600 clamp(1.375rem, 1.2rem + 0.7vw, 1.75rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-3: 600 clamp(1.25rem, 1.15rem + 0.4vw, 1.5rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-4: 600 clamp(1.125rem, 1.05rem + 0.3vw, 1.25rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-5: 600 clamp(1.0625rem, 1rem + 0.25vw, 1.125rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-6: 600 1rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text-lg: 400 1.25rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text: 400 1rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text-sm: 400 0.875rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+
+  --shadow-sm: inset 0 1px 0 rgba(255, 255, 255, 0.025), 0 2px 4px rgba(0, 0, 0, 0.22);
+  --shadow-md: inset 0 1px 0 rgba(255, 255, 255, 0.035), 0 4px 10px rgba(0, 0, 0, 0.30);
+  --shadow-lg: inset 0 1px 0 rgba(255, 255, 255, 0.045), 0 10px 30px rgba(0, 0, 0, 0.38);
+
+  --shadow-inset-sm: inset 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-inset-md: inset 0 2px 5px rgba(0, 0, 0, 0.32);
+  --shadow-inset-lg: inset 0 3px 10px rgba(0, 0, 0, 0.40);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  --blur: blur(10px);
+}
+
+/* Light Sky -------------------------------------------------*/
+[data-theme="light-sky"] {
+  --color-background:
+    radial-gradient(ellipse 45% 55% at 100% 0%, rgba(14, 165, 233, 0.42), transparent 100%) fixed,
+    radial-gradient(ellipse 40% 50% at 0% 45%, rgba(125, 211, 252, 0.46), transparent 100%) fixed,
+    radial-gradient(ellipse 65% 45% at 60% 112%, rgba(56, 130, 246, 0.24), transparent 100%) fixed,
+    #F6FBFF;
+  --color-surface-1: #FFFFFF;
+  --color-surface-2: #E8F6FE;
+  --color-border: #BAE3FB;
+
+  --color-accent: #0EA5E9;
+  --color-on-accent: #FFFFFF;
+
+  --color-title: #06233A;
+  --color-subtitle: #0E3654;
+  --color-heading: #1F4E70;
+  --color-text: #48687F;
+
+  --letter-spacing-title-hero: -0.02em;
+  --letter-spacing-title: -0.01em;
+  --letter-spacing-subtitle: 0;
+  --letter-spacing-heading: 0;
+  --letter-spacing-text: 0;
+
+  --font-title-hero: 700 clamp(2.5rem, 1.25rem + 5vw, 5.5rem) "Sora", -apple-system, "Segoe UI", sans-serif;
+  --font-title: 700 clamp(1.75rem, 1.4rem + 1.5vw, 2.25rem) "Sora", -apple-system, "Segoe UI", sans-serif;
+  --font-subtitle: 600 clamp(1.375rem, 1.2rem + 0.7vw, 1.75rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-3: 600 clamp(1.25rem, 1.15rem + 0.4vw, 1.5rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-4: 600 clamp(1.125rem, 1.05rem + 0.3vw, 1.25rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-5: 600 clamp(1.0625rem, 1rem + 0.25vw, 1.125rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-6: 600 1rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text-lg: 400 1.25rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text: 400 1rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text-sm: 400 0.875rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+
+  --shadow-sm: 0 2px 4px rgba(8, 74, 120, 0.06);
+  --shadow-md: 0 4px 10px rgba(8, 74, 120, 0.09);
+  --shadow-lg: 0 10px 30px rgba(8, 74, 120, 0.13);
+
+  --shadow-inset-sm: inset 0 1px 2px rgba(8, 74, 120, 0.06);
+  --shadow-inset-md: inset 0 2px 5px rgba(8, 74, 120, 0.09);
+  --shadow-inset-lg: inset 0 3px 10px rgba(8, 74, 120, 0.13);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  --blur: blur(10px);
+}
+
+/* Dark Sky --------------------------------------------------*/
+[data-theme="dark-sky"] {
+  --color-background:
+    radial-gradient(ellipse 45% 55% at 100% 0%, rgba(14, 165, 233, 0.34), transparent 100%) fixed,
+    radial-gradient(ellipse 40% 50% at 0% 45%, rgba(125, 211, 252, 0.14), transparent 100%) fixed,
+    radial-gradient(ellipse 65% 45% at 60% 112%, rgba(56, 130, 246, 0.26), transparent 100%) fixed,
+    #070E17;
+  --color-surface-1: #0D1825;
+  --color-surface-2: #132234;
+  --color-border: #1F4466;
+
+  --color-accent: #0EA5E9;
+  --color-on-accent: #FFFFFF;
+
+  --color-title: #FFFFFF;
+  --color-subtitle: #DBEBF7;
+  --color-heading: #B3CEE3;
+  --color-text: #8BA8BF;
+
+  --letter-spacing-title-hero: -0.02em;
+  --letter-spacing-title: -0.01em;
+  --letter-spacing-subtitle: 0;
+  --letter-spacing-heading: 0;
+  --letter-spacing-text: 0;
+
+  --font-title-hero: 700 clamp(2.5rem, 1.25rem + 5vw, 5.5rem) "Sora", -apple-system, "Segoe UI", sans-serif;
+  --font-title: 700 clamp(1.75rem, 1.4rem + 1.5vw, 2.25rem) "Sora", -apple-system, "Segoe UI", sans-serif;
+  --font-subtitle: 600 clamp(1.375rem, 1.2rem + 0.7vw, 1.75rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-3: 600 clamp(1.25rem, 1.15rem + 0.4vw, 1.5rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-4: 600 clamp(1.125rem, 1.05rem + 0.3vw, 1.25rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-5: 600 clamp(1.0625rem, 1rem + 0.25vw, 1.125rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-6: 600 1rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text-lg: 400 1.25rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text: 400 1rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text-sm: 400 0.875rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+
+  --shadow-sm: inset 0 1px 0 rgba(255, 255, 255, 0.025), 0 2px 4px rgba(0, 0, 0, 0.22);
+  --shadow-md: inset 0 1px 0 rgba(255, 255, 255, 0.035), 0 4px 10px rgba(0, 0, 0, 0.30);
+  --shadow-lg: inset 0 1px 0 rgba(255, 255, 255, 0.045), 0 10px 30px rgba(0, 0, 0, 0.38);
+
+  --shadow-inset-sm: inset 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-inset-md: inset 0 2px 5px rgba(0, 0, 0, 0.32);
+  --shadow-inset-lg: inset 0 3px 10px rgba(0, 0, 0, 0.40);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  --blur: blur(10px);
+}
+
+/* Light Blue ------------------------------------------------*/
+[data-theme="light-blue"] {
+  --color-background:
+    radial-gradient(ellipse 45% 55% at 100% 0%, rgba(37, 99, 235, 0.36), transparent 100%) fixed,
+    radial-gradient(ellipse 40% 50% at 0% 45%, rgba(96, 165, 250, 0.40), transparent 100%) fixed,
+    radial-gradient(ellipse 65% 45% at 60% 112%, rgba(67, 56, 202, 0.24), transparent 100%) fixed,
+    #F7F9FF;
+  --color-surface-1: #FFFFFF;
+  --color-surface-2: #EAF1FE;
+  --color-border: #C3D6FB;
+
+  --color-accent: #2563EB;
+  --color-on-accent: #FFFFFF;
+
+  --color-title: #08163A;
+  --color-subtitle: #122552;
+  --color-heading: #25396C;
+  --color-text: #4F5D82;
+
+  --letter-spacing-title-hero: -0.02em;
+  --letter-spacing-title: -0.01em;
+  --letter-spacing-subtitle: 0;
+  --letter-spacing-heading: 0;
+  --letter-spacing-text: 0;
+
+  --font-title-hero: 700 clamp(2.5rem, 1.25rem + 5vw, 5.5rem) "Sora", -apple-system, "Segoe UI", sans-serif;
+  --font-title: 700 clamp(1.75rem, 1.4rem + 1.5vw, 2.25rem) "Sora", -apple-system, "Segoe UI", sans-serif;
+  --font-subtitle: 600 clamp(1.375rem, 1.2rem + 0.7vw, 1.75rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-3: 600 clamp(1.25rem, 1.15rem + 0.4vw, 1.5rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-4: 600 clamp(1.125rem, 1.05rem + 0.3vw, 1.25rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-5: 600 clamp(1.0625rem, 1rem + 0.25vw, 1.125rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-6: 600 1rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text-lg: 400 1.25rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text: 400 1rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text-sm: 400 0.875rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+
+  --shadow-sm: 0 2px 4px rgba(18, 44, 120, 0.06);
+  --shadow-md: 0 4px 10px rgba(18, 44, 120, 0.09);
+  --shadow-lg: 0 10px 30px rgba(18, 44, 120, 0.13);
+
+  --shadow-inset-sm: inset 0 1px 2px rgba(18, 44, 120, 0.06);
+  --shadow-inset-md: inset 0 2px 5px rgba(18, 44, 120, 0.09);
+  --shadow-inset-lg: inset 0 3px 10px rgba(18, 44, 120, 0.13);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  --blur: blur(10px);
+}
+
+/* Dark Blue -------------------------------------------------*/
+[data-theme="dark-blue"] {
+  --color-background:
+    radial-gradient(ellipse 45% 55% at 100% 0%, rgba(37, 99, 235, 0.40), transparent 100%) fixed,
+    radial-gradient(ellipse 40% 50% at 0% 45%, rgba(96, 165, 250, 0.17), transparent 100%) fixed,
+    radial-gradient(ellipse 65% 45% at 60% 112%, rgba(67, 56, 202, 0.30), transparent 100%) fixed,
+    #070A17;
+  --color-surface-1: #0E1326;
+  --color-surface-2: #151C37;
+  --color-border: #263468;
+
+  --color-accent: #2563EB;
+  --color-on-accent: #FFFFFF;
+
+  --color-title: #FFFFFF;
+  --color-subtitle: #DCE3F7;
+  --color-heading: #B5C1E4;
+  --color-text: #8E9BC2;
+
+  --letter-spacing-title-hero: -0.02em;
+  --letter-spacing-title: -0.01em;
+  --letter-spacing-subtitle: 0;
+  --letter-spacing-heading: 0;
+  --letter-spacing-text: 0;
+
+  --font-title-hero: 700 clamp(2.5rem, 1.25rem + 5vw, 5.5rem) "Sora", -apple-system, "Segoe UI", sans-serif;
+  --font-title: 700 clamp(1.75rem, 1.4rem + 1.5vw, 2.25rem) "Sora", -apple-system, "Segoe UI", sans-serif;
+  --font-subtitle: 600 clamp(1.375rem, 1.2rem + 0.7vw, 1.75rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-3: 600 clamp(1.25rem, 1.15rem + 0.4vw, 1.5rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-4: 600 clamp(1.125rem, 1.05rem + 0.3vw, 1.25rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-5: 600 clamp(1.0625rem, 1rem + 0.25vw, 1.125rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-6: 600 1rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text-lg: 400 1.25rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text: 400 1rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text-sm: 400 0.875rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+
+  --shadow-sm: inset 0 1px 0 rgba(255, 255, 255, 0.025), 0 2px 4px rgba(0, 0, 0, 0.22);
+  --shadow-md: inset 0 1px 0 rgba(255, 255, 255, 0.035), 0 4px 10px rgba(0, 0, 0, 0.30);
+  --shadow-lg: inset 0 1px 0 rgba(255, 255, 255, 0.045), 0 10px 30px rgba(0, 0, 0, 0.38);
+
+  --shadow-inset-sm: inset 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-inset-md: inset 0 2px 5px rgba(0, 0, 0, 0.32);
+  --shadow-inset-lg: inset 0 3px 10px rgba(0, 0, 0, 0.40);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  --blur: blur(10px);
+}
+
+/* Light Indigo ----------------------------------------------*/
+[data-theme="light-indigo"] {
+  --color-background:
+    radial-gradient(ellipse 45% 55% at 100% 0%, rgba(79, 70, 229, 0.36), transparent 100%) fixed,
+    radial-gradient(ellipse 40% 50% at 0% 45%, rgba(129, 140, 248, 0.38), transparent 100%) fixed,
+    radial-gradient(ellipse 65% 45% at 60% 112%, rgba(55, 48, 163, 0.26), transparent 100%) fixed,
+    #F8F8FF;
+  --color-surface-1: #FFFFFF;
+  --color-surface-2: #EEEDFD;
+  --color-border: #CECBF8;
+
+  --color-accent: #4F46E5;
+  --color-on-accent: #FFFFFF;
+
+  --color-title: #120F3D;
+  --color-subtitle: #201C58;
+  --color-heading: #353072;
+  --color-text: #585486;
+
+  --letter-spacing-title-hero: -0.02em;
+  --letter-spacing-title: -0.01em;
+  --letter-spacing-subtitle: 0;
+  --letter-spacing-heading: 0;
+  --letter-spacing-text: 0;
+
+  --font-title-hero: 700 clamp(2.5rem, 1.25rem + 5vw, 5.5rem) "Sora", -apple-system, "Segoe UI", sans-serif;
+  --font-title: 700 clamp(1.75rem, 1.4rem + 1.5vw, 2.25rem) "Sora", -apple-system, "Segoe UI", sans-serif;
+  --font-subtitle: 600 clamp(1.375rem, 1.2rem + 0.7vw, 1.75rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-3: 600 clamp(1.25rem, 1.15rem + 0.4vw, 1.5rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-4: 600 clamp(1.125rem, 1.05rem + 0.3vw, 1.25rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-5: 600 clamp(1.0625rem, 1rem + 0.25vw, 1.125rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-6: 600 1rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text-lg: 400 1.25rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text: 400 1rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text-sm: 400 0.875rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+
+  --shadow-sm: 0 2px 4px rgba(42, 34, 125, 0.06);
+  --shadow-md: 0 4px 10px rgba(42, 34, 125, 0.09);
+  --shadow-lg: 0 10px 30px rgba(42, 34, 125, 0.13);
+
+  --shadow-inset-sm: inset 0 1px 2px rgba(42, 34, 125, 0.06);
+  --shadow-inset-md: inset 0 2px 5px rgba(42, 34, 125, 0.09);
+  --shadow-inset-lg: inset 0 3px 10px rgba(42, 34, 125, 0.13);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  --blur: blur(10px);
+}
+
+/* Dark Indigo -----------------------------------------------*/
+[data-theme="dark-indigo"] {
+  --color-background:
+    radial-gradient(ellipse 45% 55% at 100% 0%, rgba(79, 70, 229, 0.42), transparent 100%) fixed,
+    radial-gradient(ellipse 40% 50% at 0% 45%, rgba(129, 140, 248, 0.19), transparent 100%) fixed,
+    radial-gradient(ellipse 65% 45% at 60% 112%, rgba(55, 48, 163, 0.36), transparent 100%) fixed,
+    #0A0918;
+  --color-surface-1: #131128;
+  --color-surface-2: #1C193B;
+  --color-border: #332E6E;
+
+  --color-accent: #4F46E5;
+  --color-on-accent: #FFFFFF;
+
+  --color-title: #FFFFFF;
+  --color-subtitle: #E1DFF8;
+  --color-heading: #BDBAE6;
+  --color-text: #9794C4;
+
+  --letter-spacing-title-hero: -0.02em;
+  --letter-spacing-title: -0.01em;
+  --letter-spacing-subtitle: 0;
+  --letter-spacing-heading: 0;
+  --letter-spacing-text: 0;
+
+  --font-title-hero: 700 clamp(2.5rem, 1.25rem + 5vw, 5.5rem) "Sora", -apple-system, "Segoe UI", sans-serif;
+  --font-title: 700 clamp(1.75rem, 1.4rem + 1.5vw, 2.25rem) "Sora", -apple-system, "Segoe UI", sans-serif;
+  --font-subtitle: 600 clamp(1.375rem, 1.2rem + 0.7vw, 1.75rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-3: 600 clamp(1.25rem, 1.15rem + 0.4vw, 1.5rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-4: 600 clamp(1.125rem, 1.05rem + 0.3vw, 1.25rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-5: 600 clamp(1.0625rem, 1rem + 0.25vw, 1.125rem) "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-heading-6: 600 1rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text-lg: 400 1.25rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text: 400 1rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+  --font-text-sm: 400 0.875rem "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif;
+
+  --shadow-sm: inset 0 1px 0 rgba(255, 255, 255, 0.025), 0 2px 4px rgba(0, 0, 0, 0.22);
+  --shadow-md: inset 0 1px 0 rgba(255, 255, 255, 0.035), 0 4px 10px rgba(0, 0, 0, 0.30);
+  --shadow-lg: inset 0 1px 0 rgba(255, 255, 255, 0.045), 0 10px 30px rgba(0, 0, 0, 0.38);
+
+  --shadow-inset-sm: inset 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-inset-md: inset 0 2px 5px rgba(0, 0, 0, 0.32);
+  --shadow-inset-lg: inset 0 3px 10px rgba(0, 0, 0, 0.40);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  --blur: blur(10px);
+}
 
 /*============================================================*/
 /*============================================================*/
